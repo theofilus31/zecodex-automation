@@ -11,7 +11,7 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p><em>Last updated: November 21, 2026</em></p>
+<p><em>Last updated: December 18, 2026</em></p>
 
 <p>ZECODEX Automation ("the app") is a private tool used only by the owner of the ZECODEX YouTube channel to manage
 that channel. This policy explains what data the app accesses and how it is used, stored, shared and deleted.</p>
@@ -26,13 +26,19 @@ that channel. This policy explains what data the app accesses and how it is used
 <ul>
   <li><strong>YouTube account and channel information</strong> (channel name, ID, subscriber count), to confirm the correct channel is connected.</li>
   <li><strong>YouTube Analytics data</strong> for the connected channel (views, watch time, retention, traffic sources, audience country, age and gender in aggregate), to plan content.</li>
-  <li><strong>Video upload access</strong>, to upload videos the channel owner has approved.</li>
+  <li><strong>Video upload access</strong>, to upload videos the channel owner has approved (or, only during a
+      time-limited approval delegation the owner switches on explicitly, videos the app's review step approved on the
+      owner's behalf; the owner is notified of each one).</li>
   <li><strong>Public YouTube data</strong> (search results and public video statistics), to identify trending topics and to measure when the channel's own videos gain views.</li>
   <li><strong>Comments on the channel's own videos</strong> (comment text, the commenter's public display name, like count and
       date), to reply to viewers as the channel. This uses the <code>youtube.force-ssl</code> permission. The app only reads
       comments and posts replies on the owner's own videos; it never deletes, edits, hides or moderates comments.</li>
   <li><strong>The publishing status and scheduled time</strong> of the channel's own scheduled videos, so the app's
-      schedule matches changes the owner makes in YouTube Studio.</li>
+      schedule matches changes the owner makes in YouTube Studio. When the owner schedules a priority video, the app may
+      move the scheduled publish time of one of the channel's own scheduled videos to a later free slot.</li>
+  <li><strong>Public metadata of a YouTube video the owner sends as a reference</strong> (title, channel name,
+      description, duration), read only when the owner shares a link with the app. The app never downloads, records or
+      stores YouTube videos or audio.</li>
 </ul>
 
 <h2>How the data is used</h2>
@@ -56,6 +62,7 @@ that channel. This policy explains what data the app accesses and how it is used
   <li>Public YouTube data of other channels (trend research) and per-fetch snapshots are deleted after 30 days.</li>
   <li>The channel's own Analytics data is refreshed daily; rows older than the refreshed window (90 days) are deleted.</li>
   <li>Hourly view-count snapshots are kept for 30 days.</li>
+  <li>Metadata of reference videos the owner shared is deleted 30 days after it was read.</li>
   <li>Comments and the app's record of its replies are deleted 30 days after they were fetched. The replies themselves
       stay on YouTube until the owner or the commenter deletes them there.</li>
 </ul>
